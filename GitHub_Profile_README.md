@@ -82,6 +82,20 @@ $ cat about_me.log
 
 </div>
 
+---
+
+## 🌍 My Code — Rendered as an Isometric Voxel World
+
+<div align="center">
+
+[![3D Contrib](https://raw.githubusercontent.com/Infinite-L00pBaCk/Infinite-L00pBaCk/main/profile-3d-contrib/profile-night-rainbow.svg)](https://github.com/Infinite-L00pBaCk)
+
+</div>
+
+---
+
+## 📈 Activity Graph
+
 <div align="center">
 
 [![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Infinite-L00pBaCk&theme=tokyo-night&bg_color=0D1117&color=00D4FF&line=00D4FF&point=FF6B35&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
@@ -95,7 +109,7 @@ $ cat about_me.log
 ```
 🥇  Hackathon Winner
 📜  Cisco Certified — Introduction to Cybersecurity
-📜  Google Analytics Certified  
+📜  Google Analytics Certified
 📜  Certified — Introduction to Generative AI (VLSI)
 🔬  Cisco Community Research Intern @ VIT Bhopal
 ```
